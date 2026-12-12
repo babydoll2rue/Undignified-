@@ -1,0 +1,73 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Exhibit of Undignified</title>
+
+<style>
+body {
+  margin: 0;
+  background: #000;
+}
+
+.exhibit {
+  position: relative;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.exhibit img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.film {
+  position: absolute;
+  cursor: pointer;
+  transition: background .4s, box-shadow .4s;
+}
+
+.film:hover {
+  background: rgba(150, 190, 220, .12);
+  box-shadow: 0 0 20px rgba(150, 190, 220, .5);
+}
+
+.left-film {
+  top: 56%;
+  left: 45%;
+  width: 9%;
+  height: 44%;
+  clip-path: polygon(25% 0, 100% 0, 80% 100%, 0 100%);
+}
+
+.right-film {
+  top: 59%;
+  left: 67%;
+  width: 9%;
+  height: 41%;
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="exhibit">
+
+  <img src="homepage.png"
+       alt="The Exhibit of Undignified">
+
+  <a class="film left-film"
+     href="book.html"
+     aria-label="Enter the exhibit"></a>
+
+  <a class="film right-film"
+     href="book.html"
+     aria-label="Open the book"></a>
+
+</main>
+
+</body>
+</html>
